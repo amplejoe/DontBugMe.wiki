@@ -1,6 +1,6 @@
 #Welcome to DontBugMe
 
-This game is the result of the [2nd Klagenfurt Game Jam 2015](http://itec.aau.at/gamejam/).
+This game is the result of the [2nd Klagenfurt Game Jam 2015](http://itec.aau.at/gamejam/) ([#klujam](\https://twitter.com/hashtag/klujam?src=hash)).
 It's a 1 Keyboard Multiplayer Game that features energetic bugs, which race each other
 on a single screen. The Bugs are named and modelled after Austrian skiing athletes - 
 Andi Goldi, Marcel Hirschi, Raini Schöni & Marlies Schildi. They are controlled by up to 4 players 
